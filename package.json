@@ -1,12 +1,19 @@
 {
-  "name": "mcp-gemini-web-search",
+  "name": "@iflow-mcp/mofumofu3n-mcp-gemini-web-search",
   "version": "1.0.0",
-  "description": "",
+  "description": "MCP server for Gemini web search functionality",
   "main": "index.js",
+  "bin": {
+    "iflow-mcp_mofumofu3n-mcp-gemini-web-search": "index.js"
+  },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "keywords": [],
+  "keywords": [
+    "mcp",
+    "gemini",
+    "web-search"
+  ],
   "author": "",
   "license": "ISC",
   "type": "module",
